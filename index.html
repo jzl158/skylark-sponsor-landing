@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Become a Founding Activation Partner — Skylark at Demo Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#6B3FA0;
+    --teal-deep:#4A2679;
+    --teal-ink:#2C1450;
+    --gold:#D9A441;
+    --gold-soft:#F0D69B;
+    --cream:#F5F1E8;
+    --cream-2:#EDE7D6;
+    --ink:#1E1630;
+    --muted:#645A73;
+    --line:rgba(107,63,160,.16);
+    --card:#FFFFFF;
+    --shadow:0 1px 2px rgba(44,20,80,.06), 0 12px 32px -12px rgba(44,20,80,.24);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .mono{font-family:'JetBrains Mono',monospace;letter-spacing:.02em}
+  .display{font-family:'Space Grotesk',sans-serif}
+
+  /* ---------- eyebrow / label ---------- */
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold);display:inline-flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:inline-block}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(120% 90% at 85% -10%, rgba(217,164,65,.20), transparent 55%),
+      linear-gradient(160deg,var(--teal-ink) 0%,var(--teal-deep) 45%,#7A4BB5 100%);
+    color:var(--cream);
+    padding:0;
+    overflow:hidden;
+  }
+  .hero-grid-bg{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(245,241,232,.05) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(245,241,232,.05) 1px,transparent 1px);
+    background-size:44px 44px;
+    mask-image:radial-gradient(circle at 70% 20%,#000 0%,transparent 75%);
+    opacity:.7;
+  }
+  .hero-inner{position:relative;padding:64px 0 96px}
+  .brandmark{
+    display:flex;align-items:center;gap:12px;margin-bottom:56px;
+  }
+  .brandmark .dot{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(150deg,var(--gold),#B77E28);
+    display:grid;place-items:center;color:var(--teal-ink);font-weight:700;
+    font-family:'Space Grotesk';font-size:19px;box-shadow:0 6px 18px -6px rgba(217,164,65,.7);
+  }
+  .brandmark span{font-family:'Space Grotesk';font-weight:700;font-size:19px;letter-spacing:.04em}
+  .brandmark small{color:var(--gold-soft);font-size:12px;font-family:'JetBrains Mono';letter-spacing:.08em;margin-left:auto}
+
+  .hero h1{
+    font-family:'Space Grotesk';font-weight:700;
+    font-size:clamp(38px,6.4vw,72px);line-height:1.02;letter-spacing:-.02em;
+    max-width:15ch;margin:22px 0 20px;
+  }
+  .hero h1 em{font-style:normal;color:var(--gold);position:relative}
+  .hero .lede{
+    font-size:clamp(17px,2.1vw,21px);color:rgba(245,241,232,.82);
+    max-width:52ch;margin-bottom:38px;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn{
+    font-family:'Space Grotesk';font-weight:600;font-size:16px;
+    padding:15px 26px;border-radius:12px;border:0;cursor:pointer;
+    text-decoration:none;display:inline-flex;align-items:center;gap:9px;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-gold{background:linear-gradient(150deg,var(--gold),#C48B2C);color:var(--teal-ink);
+    box-shadow:0 10px 26px -8px rgba(217,164,65,.6)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -8px rgba(217,164,65,.75)}
+  .btn-ghost{background:rgba(245,241,232,.08);color:var(--cream);border:1px solid rgba(245,241,232,.25)}
+  .btn-ghost:hover{background:rgba(245,241,232,.15)}
+
+  .hero-stats{
+    display:flex;flex-wrap:wrap;gap:34px;margin-top:56px;padding-top:30px;
+    border-top:1px solid rgba(245,241,232,.16);
+  }
+  .hero-stats .s{display:flex;flex-direction:column;gap:2px}
+  .hero-stats .n{font-family:'Space Grotesk';font-weight:700;font-size:30px;color:var(--gold-soft)}
+  .hero-stats .l{font-size:12.5px;color:rgba(245,241,232,.6);font-family:'JetBrains Mono';letter-spacing:.05em}
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:78px 0}
+  .sec-head{max-width:60ch;margin-bottom:44px}
+  .sec-head h2{
+    font-family:'Space Grotesk';font-weight:700;
+    font-size:clamp(26px,3.6vw,38px);line-height:1.08;letter-spacing:-.015em;margin:14px 0 12px;
+  }
+  .sec-head p{color:var(--muted);font-size:17px;max-width:54ch}
+
+  /* ---------- THE PITCH (what it is) ---------- */
+  .pitch{background:var(--cream)}
+  .pitch-quote{
+    font-family:'Space Grotesk';font-weight:500;
+    font-size:clamp(21px,3vw,30px);line-height:1.32;letter-spacing:-.01em;
+    color:var(--teal-deep);max-width:24ch;
+    border-left:4px solid var(--gold);padding-left:26px;
+  }
+  .pitch-quote b{color:var(--ink);font-weight:700}
+
+  /* ---------- VALUE CARDS ---------- */
+  .value{background:var(--cream-2)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{
+    background:var(--card);border-radius:18px;padding:28px 24px 26px;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:attr(data-n);position:absolute;top:16px;right:18px;
+    font-family:'JetBrains Mono';font-size:12px;color:var(--gold);font-weight:600;letter-spacing:.1em;
+  }
+  .card .ic{
+    width:46px;height:46px;border-radius:12px;background:rgba(107,63,160,.09);
+    display:grid;place-items:center;margin-bottom:18px;
+  }
+  .card .ic svg{width:24px;height:24px;stroke:var(--teal);fill:none;stroke-width:1.8}
+  .card h3{font-family:'Space Grotesk';font-weight:600;font-size:19px;margin-bottom:8px;color:var(--teal-deep)}
+  .card p{color:var(--muted);font-size:14.5px;line-height:1.55}
+
+  /* ---------- PROCESS / QUEST LINE ---------- */
+  .process{background:var(--teal-ink);color:var(--cream);position:relative;overflow:hidden}
+  .process .hero-grid-bg{opacity:.5}
+  .process .sec-head h2{color:var(--cream)}
+  .process .sec-head p{color:rgba(245,241,232,.66)}
+  .questline{position:relative;display:grid;gap:0;margin-top:10px}
+  .qstep{
+    position:relative;display:grid;grid-template-columns:64px 1fr;gap:22px;
+    padding:26px 0;border-bottom:1px solid rgba(245,241,232,.12);align-items:start;
+  }
+  .qstep:last-child{border-bottom:0}
+  .qnode{
+    width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);
+    display:grid;place-items:center;font-family:'Space Grotesk';font-weight:700;
+    color:var(--gold);font-size:17px;background:rgba(217,164,65,.08);
+    position:relative;z-index:2;
+  }
+  .qstep:not(:last-child) .qnode::after{
+    content:"";position:absolute;top:44px;left:50%;transform:translateX(-50%);
+    width:1.5px;height:64px;background:linear-gradient(var(--gold),rgba(217,164,65,.15));
+  }
+  .qbody h4{font-family:'Space Grotesk';font-weight:600;font-size:18px;margin-bottom:5px}
+  .qbody p{color:rgba(245,241,232,.72);font-size:15px;max-width:56ch}
+  .qtag{
+    font-family:'JetBrains Mono';font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--gold-soft);display:inline-block;margin-top:8px;
+    background:rgba(217,164,65,.12);padding:3px 9px;border-radius:6px;
+  }
+
+  /* ---------- COST / OFFER ---------- */
+  .offer{background:var(--cream)}
+  .offer-card{
+    background:linear-gradient(160deg,#FFFFFF, #FBF6EA);
+    border:1px solid var(--line);border-radius:24px;overflow:hidden;
+    box-shadow:0 20px 60px -24px rgba(44,20,80,.32);
+    display:grid;grid-template-columns:1.15fr 1fr;
+  }
+  .offer-left{padding:44px 40px}
+  .ribbon{
+    display:inline-block;font-family:'JetBrains Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--teal-ink);
+    background:var(--gold-soft);padding:6px 12px;border-radius:8px;margin-bottom:20px;
+  }
+  .offer-left h3{font-family:'Space Grotesk';font-weight:700;font-size:26px;color:var(--teal-deep);margin-bottom:6px}
+  .offer-left .sub{color:var(--muted);font-size:15px;margin-bottom:26px}
+  .price-row{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+  .price-was{font-family:'Space Grotesk';font-size:20px;color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(91,107,105,.5)}
+  .price-now{font-family:'Space Grotesk';font-weight:700;font-size:52px;color:var(--teal-deep);line-height:1}
+  .price-unit{font-size:15px;color:var(--muted)}
+  .price-note{font-size:13.5px;color:var(--muted);margin-top:10px;max-width:40ch}
+  .incl{list-style:none;margin-top:26px;display:grid;gap:12px}
+  .incl li{display:flex;gap:12px;font-size:15px;color:var(--ink);align-items:flex-start}
+  .incl li svg{width:19px;height:19px;stroke:var(--teal);fill:none;stroke-width:2.2;flex-shrink:0;margin-top:2px}
+  .offer-right{
+    background:linear-gradient(165deg,var(--teal-deep),var(--teal-ink));
+    color:var(--cream);padding:44px 36px;display:flex;flex-direction:column;justify-content:center;gap:18px;
+  }
+  .offer-right h4{font-family:'Space Grotesk';font-weight:600;font-size:19px;color:var(--gold-soft)}
+  .contrib{display:grid;gap:14px}
+  .contrib .item{display:flex;gap:14px;align-items:flex-start}
+  .contrib .cn{
+    font-family:'Space Grotesk';font-weight:700;color:var(--teal-ink);
+    background:var(--gold);width:26px;height:26px;border-radius:7px;display:grid;place-items:center;
+    font-size:14px;flex-shrink:0;
+  }
+  .contrib .ct{font-size:14.5px;color:rgba(245,241,232,.85);line-height:1.5}
+  .contrib .ct b{color:var(--cream);display:block;font-family:'Space Grotesk';font-weight:600;margin-bottom:1px}
+  .refund{font-size:12.5px;color:rgba(245,241,232,.6);border-top:1px solid rgba(245,241,232,.15);padding-top:16px;margin-top:4px}
+
+  /* ---------- CLOSE / CTA ---------- */
+  .close{background:var(--cream-2);text-align:center;padding:88px 0}
+  .close h2{font-family:'Space Grotesk';font-weight:700;font-size:clamp(28px,4.2vw,44px);letter-spacing:-.02em;color:var(--teal-deep);max-width:20ch;margin:0 auto 18px}
+  .close p{color:var(--muted);font-size:17px;max-width:48ch;margin:0 auto 32px}
+  .close .btn-gold{font-size:17px;padding:17px 34px}
+  .close .slots{margin-top:22px;font-family:'JetBrains Mono';font-size:13px;letter-spacing:.06em;color:var(--teal)}
+  .close .slots b{color:var(--gold);}
+
+  footer{background:var(--teal-ink);color:rgba(245,241,232,.55);padding:30px 0;font-size:13px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+  footer .fm{display:flex;align-items:center;gap:9px;color:var(--cream);font-family:'Space Grotesk';font-weight:600}
+  footer .fm .dot{width:22px;height:22px;border-radius:6px;background:linear-gradient(150deg,var(--gold),#B77E28);display:grid;place-items:center;color:var(--teal-ink);font-size:13px;font-weight:700}
+
+  @media (max-width:860px){
+    .cards{grid-template-columns:1fr}
+    .offer-card{grid-template-columns:1fr}
+    .hero-inner{padding:48px 0 72px}
+    .brandmark{margin-bottom:40px}
+    section{padding:60px 0}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.in{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="wrap hero-inner">
+    <div class="brandmark">
+      <div class="dot">S</div>
+      <span>SKYLARK</span>
+      <small>PARTNER INVITATION</small>
+    </div>
+    <div class="eyebrow">Founding Activation Partner — Demo Day</div>
+    <h1>Put your brand inside the <em>most-played</em> booth on the floor.</h1>
+    <p class="lede">Skylark is turning Demo Day into a live game. Five brands become quest stops in a venue-wide scavenger hunt. Players hunt, tap, and climb a live leaderboard, and every one who visits your stop becomes a lead we hand straight to you.</p>
+    <div class="hero-cta">
+      <a href="#offer" class="btn btn-gold">See the partner offer &rarr;</a>
+      <a href="#how" class="btn btn-ghost">How it works</a>
+    </div>
+    <div class="hero-stats">
+      <div class="s"><div class="n">5</div><div class="l">FOUNDING SLOTS</div></div>
+      <div class="s"><div class="n">1</div><div class="l">LIVE LEADERBOARD</div></div>
+      <div class="s"><div class="n">100%</div><div class="l">OF YOUR QUEST LEADS</div></div>
+      <div class="s"><div class="n">0</div><div class="l">BROCHURES INVOLVED</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ THE PITCH ============ -->
+<section class="pitch">
+  <div class="wrap">
+    <div class="eyebrow reveal">The idea in one line</div>
+    <p class="pitch-quote reveal" style="margin-top:18px">
+      We turn the show floor into a live game. Attendees complete quests at partner booths, climb a real-time leaderboard, and a winner is drawn live. <b>Your booth is one of the stops they have to reach.</b>
+    </p>
+  </div>
+</section>
+
+<!-- ============ VALUE ============ -->
+<section class="value" id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Why partner</div>
+      <h2>You are not buying a logo placement. You are buying foot traffic and leads.</h2>
+      <p>The hunt is engineered to push players to your booth and capture their details the moment they arrive. Here is exactly what a founding slot delivers.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal" data-n="01">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Qualified leads, segmented to you</h3>
+        <p>Every attendee who completes your quest is captured and delivered to you after the event as a clean, dedicated list. Not a shared blob. Your leads, only.</p>
+      </div>
+      <div class="card reveal" data-n="02">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.5 5 5.5.8-4 3.9.9 5.5L12 20l-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/></svg></div>
+        <h3>Guaranteed foot traffic</h3>
+        <p>Your booth is a required checkpoint. To finish the hunt and qualify for the grand prize, players have to reach you. The game does your crowd-building.</p>
+      </div>
+      <div class="card reveal" data-n="03">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <h3>Featured on the leaderboard screen</h3>
+        <p>Your brand appears on the large live leaderboard and on the printed quest map every player carries. You are part of the most-watched spot on the floor.</p>
+      </div>
+      <div class="card reveal" data-n="04">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2v-7"/><path d="M2 7h20v5H2zM12 22V7M12 7H8.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h3.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div>
+        <h3>Your product as the prize</h3>
+        <p>Hunt rewards come from partner brands. Your product is what players earn and remember, real placement in the hands of an engaged, high-intent crowd.</p>
+      </div>
+      <div class="card reveal" data-n="05">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg></div>
+        <h3>Association with a winning format</h3>
+        <p>Gamified, own-the-floor activations are the ones that get talked about at events like these. Be part of the standout experience, not a table people walk past.</p>
+      </div>
+      <div class="card reveal" data-n="06">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5.2L4 17.5z"/><path d="M8 9h8M8 12h5"/></svg></div>
+        <h3>A live demo of what we do together</h3>
+        <p>You will see first-party data capture working in real time at your own stop, the same engagement engine Skylark can run for your brand year-round.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="how">
+  <div class="hero-grid-bg"></div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">The process</div>
+      <h2>From yes to leads in five steps.</h2>
+      <p>We handle the build, the technology, the map, and the staffing. Your lift is light.</p>
+    </div>
+    <div class="questline">
+      <div class="qstep reveal">
+        <div class="qnode">1</div>
+        <div class="qbody">
+          <h4>Claim your slot</h4>
+          <p>Confirm one of the five founding partner slots. We lock your brand into the hunt and the quest map.</p>
+          <span class="qtag">~15 min call</span>
+        </div>
+      </div>
+      <div class="qstep reveal">
+        <div class="qnode">2</div>
+        <div class="qbody">
+          <h4>We design your quest</h4>
+          <p>Skylark builds a short, on-brand quest for your booth and a dedicated QR or NFC checkpoint that captures every visitor to you.</p>
+          <span class="qtag">We do this</span>
+        </div>
+      </div>
+      <div class="qstep reveal">
+        <div class="qnode">3</div>
+        <div class="qbody">
+          <h4>You send your reward product</h4>
+          <p>Provide the product that players earn at the hunt. It becomes a featured prize and gets into the hands of the crowd.</p>
+          <span class="qtag">Your contribution</span>
+        </div>
+      </div>
+      <div class="qstep reveal">
+        <div class="qnode">4</div>
+        <div class="qbody">
+          <h4>Game day</h4>
+          <p>Players hunt the floor and hit your stop. Staff your booth as normal, the quest drives the traffic and the data capture runs itself.</p>
+          <span class="qtag">Event day</span>
+        </div>
+      </div>
+      <div class="qstep reveal">
+        <div class="qnode">5</div>
+        <div class="qbody">
+          <h4>Get your leads</h4>
+          <p>Within 48 hours, you receive your dedicated, segmented list of every attendee who completed your quest, ready for follow-up.</p>
+          <span class="qtag">Post-event</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFFER / COST ============ -->
+<section class="offer" id="offer">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">The founding partner offer</div>
+      <h2>A launch rate, because you are one of the first five.</h2>
+      <p>This is our founding cohort. The rate reflects it. Two things secure your slot: a product contribution and a small refundable commitment deposit.</p>
+    </div>
+
+    <div class="offer-card reveal">
+      <div class="offer-left">
+        <span class="ribbon">Founding cohort · limited to 5</span>
+        <h3>Activation Partner</h3>
+        <div class="sub">Everything you need to turn the hunt into leads.</div>
+        <div class="price-row">
+          <span class="price-was">$1,500</span>
+          <span class="price-now">$100</span>
+          <span class="price-unit">commitment deposit</span>
+        </div>
+        <div class="price-note">Refundable. It exists to confirm you will show up and staff your stop, not as a fee. You get it back when you do.</div>
+
+        <ul class="incl">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> A dedicated quest stop at your booth</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Your own segmented lead list, delivered in 48 hours</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Guaranteed foot traffic as a required checkpoint</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Placement on the live leaderboard and quest map</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Your product featured as a hunt reward</li>
+        </ul>
+      </div>
+
+      <div class="offer-right">
+        <h4>What secures your slot</h4>
+        <div class="contrib">
+          <div class="item">
+            <div class="cn">A</div>
+            <div class="ct"><b>Reward product</b>Contribute the product players earn at the hunt. Quantity agreed on the call.</div>
+          </div>
+          <div class="item">
+            <div class="cn">B</div>
+            <div class="ct"><b>$100 refundable deposit</b>Confirms your commitment to staff the stop on the day. Returned after the event.</div>
+          </div>
+        </div>
+        <div class="refund">No hidden costs. No per-lead charge. The deposit is the only money that changes hands, and it comes back to you.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSE ============ -->
+<section class="close" id="apply">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="justify-content:center">Five slots. First come, first locked.</div>
+      <h2>Be one of the five brands players have to find.</h2>
+      <p>Tell us your brand and we will hold a slot while we set up a quick call to design your quest.</p>
+      <a href="mailto:hello@skylark.example?subject=Founding%20Activation%20Partner%20—%20Demo%20Day&body=Brand%3A%0AContact%20name%3A%0AProduct%20we%20can%20contribute%20as%20a%20reward%3A%0ABest%20time%20for%20a%2015-min%20call%3A" class="btn btn-gold">Claim a founding slot &rarr;</a>
+      <div class="slots">SLOTS REMAINING: <b>5 of 5</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fm"><div class="dot">S</div> SKYLARK</div>
+    <div>Belonging Has Benefits · Demo Day Activation Partner Invitation</div>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.14});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{
+    el.style.transitionDelay = (Math.min(i%6,5)*60)+'ms';
+    io.observe(el);
+  });
+</script>
+</body>
+</html>
